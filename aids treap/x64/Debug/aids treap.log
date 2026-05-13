@@ -1,0 +1,3 @@
+﻿  main.cpp
+MSVCRTD.lib(exe_main.obj) : error LNK2019: nierozpoznany symbol zewnętrzny main przywołany w funkcji "int __cdecl invoke_main(void)" (?invoke_main@@YAHXZ)
+C:\Users\Paweł\Desktop\aids treap\x64\Debug\aids treap.exe : fatal error LNK1120: liczba nierozpoznanych elementów zewnętrznych: 1
